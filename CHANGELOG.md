@@ -3,6 +3,11 @@
 All notable changes to `@cryptohopper/sdk` are documented in this file.
 The format is loosely based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 0.4.0-alpha.3 — 2026-12-16
+
+### Security
+- Security: update vulnerable dependencies ([#17](https://github.com/cryptohopper/cryptohopper-node-sdk/pull/17))
+
 ## 0.4.0-alpha.2 — Unreleased
 
 ### Fixed
